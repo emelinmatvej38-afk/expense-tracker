@@ -1,102 +1,101 @@
-Expense Tracker
+# Expense Tracker
 
 A command-line expense tracking application built with Python using Object-Oriented Programming (OOP).
 
-Features
+## Features
 
-Add, edit and delete expenses
+- Add, edit, and delete expenses
+- View all expenses
+- Calculate total expenses
+- View spending statistics by category
+- Search expenses by name or category
+- Filter expenses by date range
+- Save and load expenses using JSON
+- Create and restore backup files
+- Export expenses to CSV
+- Input validation and error handling
+- Automated unit testing with `unittest`
 
-View all expenses
+## Technologies
 
-Calculate total expenses
+- Python
+- Object-Oriented Programming (OOP)
+- JSON
+- CSV
+- unittest
+- Git and GitHub
 
-View spending statistics by category
+## Project Structure
 
-Search expenses by name or category
-
-Filter expenses by date range
-
-Save and load expenses using JSON
-
-Create and restore backup files
-
-Export expenses to CSV
-
-Input validation and error handling
-
-Automated unit tests using unittest
-
-Technologies
-
-Python
-
-Object-Oriented Programming (OOP)
-
-JSON
-
-CSV
-
-unittest
-
-Git and GitHub
-
-Project Structure
-
+```text
 expense-tracker/
+│
+├── tests/
+│   ├── test_models.py
+│   ├── test_storage.py
+│   ├── test_export.py
+│   └── test_unittest.py
 │
 ├── main.py
 ├── models.py
 ├── storage_oop.py
 ├── export_oop.py
 │
-├── test_models.py
-├── test_storage.py
-├── test_export.py
-├── test_unittest.py
-│
 ├── .gitignore
 └── README.md
+```
 
-Installation and Setup
+## Installation and Setup
 
 Clone the repository:
 
+```bash
 git clone https://github.com/emelinmatvej38-afk/expense-tracker.git
+```
 
 Navigate to the project directory:
 
+```bash
 cd expense-tracker
+```
 
 Run the application:
 
+```bash
 python main.py
+```
 
-Running Tests
+## Running Tests
 
 Run all tests with:
 
-python -m unittest discover -s . -p "test_*.py" -v
+```bash
+python -m unittest discover -s tests -p "test_*.py" -v
+```
 
-The project includes automated tests for expense management, data storage, CSV export and other functionality.
+The project includes automated tests for:
 
-Current test result: 19 tests passed.
+- Expense management
+- Data storage and backup functionality
+- CSV export
+- Input validation and calculations
 
-Data Storage
+**Current test result: 19 tests passed.**
+
+## Data Storage
 
 Expenses are stored locally in JSON format.
 
 The application also supports:
 
-Creating backup files
+- Creating backup files
+- Restoring data from backups
+- Exporting expense records to CSV
 
-Restoring data from backups
+## Author
 
-Exporting expense records to CSV
+**Metthew Emelin**
 
-Author
-
-Metthew Emelin
-
-GitHub: @emelinmatvej38-afk
+GitHub: [@emelinmatvej38-afk](https://github.com/emelinmatvej38-afk)
 
 This project was developed as part of my Python programming learning journey and portfolio.

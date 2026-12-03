@@ -20,7 +20,7 @@ class TestDiscount(unittest.TestCase):
         result = calculate_discount(100,0)
         self.assertEqual(result,100)
 
-if __name__ == 'main':
+if __name__ == '__main__':
     unittest.main()
 
 

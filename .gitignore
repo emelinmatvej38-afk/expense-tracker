@@ -1,0 +1,21 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Временные тестовые файлы
+test_expenses.json
+test_backup.json
+missing_test.json
+test_expenses.csv
+
+# Файлы IDE
+.idea/
+
+# Личные данные и рабочие файлы
+expenses.json
+expenses_backup.json
+expenses.csv
